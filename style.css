@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #000;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #1db954, #000);
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #1db954;
+    color: white;
+    cursor: pointer;
+}
+
+.tracks {
+    padding: 40px;
+}
+
+.track {
+    margin-bottom: 20px;
+}
+
+.about, .contact {
+    padding: 40px;
+    background: #222;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+}

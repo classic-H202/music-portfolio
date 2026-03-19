@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Music Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>🎧 My Music</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#tracks">Tracks</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h2>Music Producer & Artist</h2>
+        <p>Creating beats, vibes & emotions 🎶</p>
+        <button onclick="scrollToTracks()">Listen Now</button>
+    </section>
+
+    <!-- Tracks Section -->
+    <section id="tracks" class="tracks">
+        <h2>My Tracks</h2>
+
+        <div class="track">
+            <h3>Track 1</h3>
+            <audio controls>
+                <source src="music/track1.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="track">
+            <h3>Track 2</h3>
+            <audio controls>
+                <source src="music/track2.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I am a music producer who loves creating unique sounds and beats.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: surendratimalcna@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 My Music Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
